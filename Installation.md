@@ -1,15 +1,33 @@
 # Installing koi
 
-Before starting any installation you will need a few things!
+Before starting any installation you should go ahead and install Krita if you haven't already!
 
 - [Krita](https://krita.org/en/download/krita-desktop/)
-- [Git](https://git-scm.com/)
-- [Anaconda](https://www.anaconda.com/) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html)
-
-> NOTE: ❗  Please follow the respective installation processes of the pre-requisites before proceeding to your operating system's instructions
 
 ---
 
-# MacOS
+# MacOS (Intel)
 
-**Step 1: ** Open a terminal and 
+Intel Macs have no usable GPU as far as i'm aware...beacuse of this we will be skipping much of the local setup. To use k.o.i. on your mac, you will need a remote backend server in this setup guide we will cover using google colab.
+
+...
+
+# Windows (local backend)
+
+Here we explain how to do a full installation locally to utilize your computer's NVIDIA gpu.
+
+...
+
+# Windows (colab backend)
+
+Here we will go over the minimal local installation and use a colab backend
+
+...
+
+# Google Colab Setup
+
+Link to this part once user's have completed their local setup.
+
+Briefly describe how to start the colab server.
+
+...
